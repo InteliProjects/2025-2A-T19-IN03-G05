@@ -1,0 +1,66 @@
+# Arquivos gerados pela IDE / Sistema
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Pacotes do nodejs
+node_modules/
+
+# Arquivos Python compilados e cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Ambientes virtuais Python
+venv/
+env/
+ENV/
+.env
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Arquivos de debug
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Arquivos de Backup
+*.orig
+*.bak
+
+# Arquivos temporários
+*.tmp
+tmp/
+
+# ATENÇÃO! Não altere a lista abaixo, para que nenhuma fonte de dados seja incorporada ao seu repositório. 
+# Isso é um compromisso firmado entre o Inteli e seus parceiros de projetos acerca da proteção de dados.
+# 
+*.csv
+*.xls
+*.xlsx
+*.tsv
+*.db
+*.sql
